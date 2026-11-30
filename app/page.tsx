@@ -553,7 +553,7 @@ export default function Home() {
         </a>
 
         <p>
-          Designed and built by Afolabi Ademolu.
+          Designed and built by Afolabi Ademolu | Frontend Developer.
           <br />
           Frontend Developer | Building for the Web.
         </p>
