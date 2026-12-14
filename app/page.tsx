@@ -1,5 +1,6 @@
 
 
+
 const projects = [
   {
     name: "NairaFlow",
@@ -31,7 +32,24 @@ const projects = [
     liveUrl: "https://school-website-demo-seven.vercel.app/",
     githubUrl: "https://github.com/afolabi-ade/school-website-demo",
   },
+  {
+    name: "Nova Digital Agency",
+    category: "DIGITAL AGENCY WEBSITE",
+    description:
+      "A modern, responsive digital agency landing page showcasing web development, branding, digital marketing and business growth services. Features a mobile-friendly navigation menu, service sections, testimonials and contact call-to-action.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+    ],
+    status: "Completed",
+    number: "03",
+    liveUrl: "https://nova-digital-landing-rust.vercel.app/",
+    githubUrl: "https://github.com/afolabi-ade/nova-digital-landing",
+  },
 ];
+
 
 
 
@@ -353,8 +371,27 @@ export default function Home() {
                       </div>
                     </div>
                   </div>
-                ) : (
-                  <div className="school-preview">
+                ) : project.name === "Nova Digital Agency" ? (
+                <div className="nova-preview">
+                  <div className="nova-preview-header">
+                    <strong>NOVA.</strong>
+                    <span>HOME</span>
+                    <span>SERVICES</span>
+                    <span>ABOUT</span>
+                    <span>CONTACT</span>
+                  </div>
+
+                  <div className="nova-preview-content">
+                    <small>CREATIVE DIGITAL SOLUTIONS</small>
+                    <h3>We Build Brands That Grow.</h3>
+                    <p>Creative strategies. Powerful digital experiences.</p>
+                    <span className="nova-preview-button">
+                      START YOUR PROJECT ↗
+                    </span>
+                  </div>
+                </div>
+              ) : (
+                <div className="school-preview">
                     <div className="school-preview-header">
                       <strong>BFA.</strong>
                       <span>HOME</span>
